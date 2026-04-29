@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmers Direct | Fresh Fruit & Veges</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8f2;
+}
+
+header {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1498575207490-43b6b6e2f2f7') center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+.btn {
+    background: #ff9800;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+form input, form textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background: #2e7d32;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+}
+
+.sticky-order {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #ff9800;
+    text-align: center;
+    padding: 10px;
+}
+
+.sticky-order a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background: #1b5e20;
+    color: white;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Farmers Direct - Fresh Veges</h2>
+</header>
+
+<div class="hero">
+    <h1>Fresh From Farm to Your Home</h1>
+    <p>Best prices in Pukekohe | Quality Guaranteed</p>
+    <a href="https://wa.me/6421XXXXXXX" class="btn">Order on WhatsApp</a>
+</div>
+
+<section>
+    <h2>🔥 Weekly Deals</h2>
+    <div class="products">
+        <div class="card">🥔 Potatoes <div class="price">$3/kg</div></div>
+        <div class="card">🥕 Carrots <div class="price">$2/kg</div></div>
+        <div class="card">🍅 Tomatoes <div class="price">$4/kg</div></div>
+        <div class="card">🥦 Broccoli <div class="price">$2 each</div></div>
+        <div class="card">🍎 Apples <div class="price">$3/kg</div></div>
+        <div class="card">🍌 Bananas <div class="price">$2.50/kg</div></div>
+    </div>
+</section>
+
+<section>
+    <h2>🛒 Place Your Order</h2>
+    <form onsubmit="sendToWhatsApp(); return false;">
+        <input type="text" id="name" placeholder="Your Name" required><br>
+        <input type="text" id="order" placeholder="Your Order (e.g. 2kg potatoes)" required><br>
+        <textarea id="address" placeholder="Pickup or Delivery Address"></textarea><br>
+        <button type="submit">Send Order</button>
+    </form>
+</section>
+
+<section>
+    <h2>📍 Find Us</h2>
+    <p>Pukekohe Racecourse - Gate 3</p>
+    <p>Every Sunday | 7AM - 1PM</p>
+</section>
+
+<footer>
+    <p>© 2026 Farmers Direct | Fresh & Local</p>
+</footer>
+
+<div class="sticky-order">
+    <a href="https://wa.me/6421XXXXXXX">📲 Order Now on WhatsApp</a>
+</div>
+
+<script>
+function sendToWhatsApp() {
+    var name = document.getElementById("name").value;
+    var order = document.getElementById("order").value;
+    var address = document.getElementById("address").value;
+
+    var message = `New Order:%0AName: ${name}%0AOrder: ${order}%0AAddress: ${address}`;
+    var url = "https://wa.me/6421XXXXXXX?text=" + message;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
