@@ -4,7 +4,58 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Farmers Direct | Fresh Fruit & Veges</title>
+<style>
+.boxes {
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff8e7;
+}
 
+.boxes h2 {
+  color: #2e7d32;
+  font-size: 32px;
+}
+
+.box-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border: 2px solid #4caf50;
+}
+
+.box-card h3 {
+  color: #ff6f00;
+}
+
+.price {
+  font-size: 34px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.box-card button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.box-card button:hover {
+  background: #1b5e20;
+}
+</style>
 <style>
 body {
     margin: 0;
@@ -138,7 +189,33 @@ footer {
         <button type="submit">Send Order</button>
     </form>
 </section>
+<section class="boxes">
+  <h2>Fruit & Vege Boxes</h2>
+  <p>Fresh seasonal fruit and vegetables packed for your family.</p>
 
+  <div class="box-container">
+    <div class="box-card">
+      <h3>Small Box</h3>
+      <p class="price">$30</p>
+      <p>Best for 1–2 people</p>
+      <button>Order Now</button>
+    </div>
+
+    <div class="box-card">
+      <h3>Family Box</h3>
+      <p class="price">$40</p>
+      <p>Great for small families</p>
+      <button>Order Now</button>
+    </div>
+
+    <div class="box-card">
+      <h3>Big Family Box</h3>
+      <p class="price">$50</p>
+      <p>Loaded with extra fruit & veges</p>
+      <button>Order Now</button>
+    </div>
+  </div>
+</section>
 <section>
     <h2>📍 Find Us</h2>
     <p>Pukekohe Racecourse - Gate 3</p>
